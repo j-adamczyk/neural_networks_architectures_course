@@ -6,6 +6,7 @@
 2. [Transformers](lab2)
 3. [Autoencoders](lab3)
 4. [Graph neural networks](lab4)
+5. [Representation learning](lab5)
 
 ## Environment setup
 
